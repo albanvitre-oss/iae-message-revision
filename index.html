@@ -15,13 +15,13 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background: #f5f5f5;
-            padding-bottom: 80px;
+            padding-bottom: 60px;
         }
         
         .header {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            padding: 20px;
+            padding: 15px;
             text-align: center;
             position: sticky;
             top: 0;
@@ -30,13 +30,33 @@
         }
         
         .header h1 {
-            font-size: 1.2rem;
-            margin-bottom: 5px;
+            font-size: 1.1rem;
+            margin-bottom: 3px;
         }
         
-        .header .score {
+        .tabs {
+            display: flex;
+            background: white;
+            border-bottom: 1px solid #e0e0e0;
+            position: sticky;
+            top: 60px;
+            z-index: 99;
+        }
+        
+        .tab {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
             font-size: 0.9rem;
-            opacity: 0.9;
+            cursor: pointer;
+            color: #999;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .tab.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
         }
         
         .container {
@@ -45,167 +65,254 @@
             margin: 0 auto;
         }
         
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
         .card {
             background: white;
             border-radius: 12px;
-            padding: 20px;
+            padding: 15px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .stat-box {
+            background: white;
+            border-radius: 10px;
+            padding: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .stat-value {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            font-size: 0.7rem;
+            color: #999;
+            margin-top: 3px;
+        }
+        
+        .progress-section {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
             margin-bottom: 15px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .progress-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .progress-bar-container {
+            margin-bottom: 10px;
+        }
+        
+        .progress-bar-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            margin-bottom: 4px;
+        }
+        
+        .progress-bar-bg {
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .progress-bar-fill {
+            height: 100%;
+            border-radius: 4px;
+            transition: width 0.3s;
+        }
+        
+        .progress-bar-fill.culture { background: #2196f3; }
+        .progress-bar-fill.francais { background: #9c27b0; }
+        .progress-bar-fill.logique { background: #ff9800; }
+        .progress-bar-fill.anglais { background: #4caf50; }
+        
+        .filter-tabs {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding: 8px 0;
+            margin-bottom: 12px;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        .filter-tab {
+            padding: 6px 12px;
+            border-radius: 16px;
+            background: white;
+            border: 2px solid #e0e0e0;
+            font-size: 0.75rem;
+            font-weight: 600;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+        
+        .filter-tab.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        
+        .btn-action {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        
+        .btn-shuffle {
+            background: #fff3e0;
+            color: #e65100;
+        }
+        
+        .btn-reset {
+            background: #ffebee;
+            color: #c62828;
         }
         
         .question-meta {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 15px;
+            margin-bottom: 10px;
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 6px;
         }
         
         .badge {
             display: inline-block;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 0.75rem;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.7rem;
             font-weight: 600;
         }
         
-        .badge-epreuve {
-            background: #e3f2fd;
-            color: #1976d2;
-        }
-        
-        .badge-theme {
-            background: #f3e5f5;
-            color: #7b1fa2;
-        }
+        .badge-epreuve { background: #e3f2fd; color: #1976d2; }
+        .badge-theme { background: #f3e5f5; color: #7b1fa2; }
         
         .question-number {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             color: #999;
             font-weight: 600;
         }
         
         .question-text {
-            font-size: 1.1rem;
-            line-height: 1.6;
-            margin-bottom: 20px;
+            font-size: 1rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
             color: #333;
         }
         
         .answers {
             display: flex;
             flex-direction: column;
-            gap: 10px;
+            gap: 8px;
         }
         
         .answer-btn {
             display: flex;
             align-items: center;
-            padding: 15px;
+            padding: 12px;
             border: 2px solid #e0e0e0;
-            border-radius: 10px;
+            border-radius: 8px;
             background: white;
             cursor: pointer;
             transition: all 0.2s;
             text-align: left;
-            font-size: 1rem;
+            font-size: 0.95rem;
         }
         
-        .answer-btn:active {
-            transform: scale(0.98);
-        }
-        
-        .answer-btn.selected {
-            border-color: #667eea;
-            background: #f0f4ff;
-        }
-        
-        .answer-btn.correct {
-            border-color: #4caf50;
-            background: #e8f5e9;
-        }
-        
-        .answer-btn.wrong {
-            border-color: #f44336;
-            background: #ffebee;
-        }
-        
-        .answer-btn:disabled {
-            cursor: default;
-        }
+        .answer-btn:active { transform: scale(0.98); }
+        .answer-btn.selected { border-color: #667eea; background: #f0f4ff; }
+        .answer-btn.correct { border-color: #4caf50; background: #e8f5e9; }
+        .answer-btn.wrong { border-color: #f44336; background: #ffebee; }
         
         .answer-letter {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 36px;
-            height: 36px;
+            width: 32px;
+            height: 32px;
             border-radius: 50%;
             background: #f0f0f0;
             font-weight: 700;
-            margin-right: 12px;
+            margin-right: 10px;
             flex-shrink: 0;
+            font-size: 0.9rem;
         }
         
-        .answer-btn.selected .answer-letter {
-            background: #667eea;
-            color: white;
-        }
+        .answer-btn.selected .answer-letter { background: #667eea; color: white; }
+        .answer-btn.correct .answer-letter { background: #4caf50; color: white; }
+        .answer-btn.wrong .answer-letter { background: #f44336; color: white; }
         
-        .answer-btn.correct .answer-letter {
-            background: #4caf50;
-            color: white;
-        }
-        
-        .answer-btn.wrong .answer-letter {
-            background: #f44336;
-            color: white;
-        }
-        
-        .answer-text {
-            flex: 1;
-            line-height: 1.4;
-        }
+        .answer-text { flex: 1; line-height: 1.3; }
         
         .feedback {
-            margin-top: 15px;
-            padding: 15px;
-            border-radius: 10px;
+            margin-top: 12px;
+            padding: 12px;
+            border-radius: 8px;
             text-align: center;
             font-weight: 600;
-            font-size: 1.1rem;
+            font-size: 1rem;
         }
         
-        .feedback.correct {
-            background: #e8f5e9;
-            color: #2e7d32;
-        }
+        .feedback.correct { background: #e8f5e9; color: #2e7d32; }
+        .feedback.wrong { background: #ffebee; color: #c62828; }
         
-        .feedback.wrong {
-            background: #ffebee;
-            color: #c62828;
-        }
-        
-        .nav-buttons {
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 10px;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
             display: flex;
-            gap: 10px;
-            margin-top: 20px;
+            gap: 8px;
+            z-index: 100;
         }
         
         .btn {
             flex: 1;
-            padding: 15px;
+            padding: 12px;
             border: none;
-            border-radius: 10px;
-            font-size: 1rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
             font-weight: 600;
             cursor: pointer;
-            transition: all 0.2s;
-        }
-        
-        .btn:active {
-            transform: scale(0.98);
         }
         
         .btn-primary {
@@ -218,130 +325,252 @@
             color: #333;
         }
         
-        .btn:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
+        .btn:disabled { opacity: 0.5; }
         
-        .bottom-nav {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: white;
-            padding: 15px;
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
-            display: flex;
-            gap: 10px;
-            z-index: 100;
-        }
-        
-        .progress-bar {
-            height: 4px;
-            background: #e0e0e0;
-            border-radius: 2px;
-            margin: 10px 0;
-            overflow: hidden;
-        }
-        
-        .progress-fill {
-            height: 100%;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            transition: width 0.3s;
-        }
-        
-        .stats {
-            display: flex;
-            justify-content: space-around;
-            padding: 15px;
+        .lesson-card {
             background: white;
             border-radius: 12px;
-            margin-bottom: 15px;
+            padding: 15px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
         
-        .stat-item {
-            text-align: center;
-        }
-        
-        .stat-value {
-            font-size: 1.5rem;
+        .lesson-title {
+            font-size: 1.1rem;
             font-weight: 700;
             color: #667eea;
+            margin-bottom: 10px;
         }
         
-        .stat-label {
-            font-size: 0.8rem;
-            color: #999;
-            margin-top: 5px;
+        .lesson-content {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #333;
         }
         
-        .filter-tabs {
-            display: flex;
-            gap: 8px;
-            overflow-x: auto;
-            padding: 10px 0;
-            margin-bottom: 15px;
-            -webkit-overflow-scrolling: touch;
+        .lesson-content ul {
+            margin-left: 20px;
+            margin-top: 8px;
         }
         
-        .filter-tab {
-            padding: 8px 16px;
-            border-radius: 20px;
-            background: white;
-            border: 2px solid #e0e0e0;
-            font-size: 0.85rem;
+        .lesson-content li {
+            margin-bottom: 5px;
+        }
+        
+        .lesson-section {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #f0f0f0;
+        }
+        
+        .lesson-section-title {
             font-weight: 600;
-            white-space: nowrap;
-            cursor: pointer;
-        }
-        
-        .filter-tab.active {
-            background: #667eea;
-            color: white;
-            border-color: #667eea;
+            color: #764ba2;
+            margin-bottom: 6px;
         }
     </style>
 </head>
 <body>
     <div class="header">
         <h1>📚 Score IAE-MESSAGE</h1>
-        <div class="score" id="headerScore">Question 1 / 500</div>
+    </div>
+    
+    <div class="tabs">
+        <div class="tab active" data-tab="questions" onclick="switchTab('questions')">Questions</div>
+        <div class="tab" data-tab="lecons" onclick="switchTab('lecons')">Leçons</div>
+        <div class="tab" data-tab="stats" onclick="switchTab('stats')">Stats</div>
     </div>
     
     <div class="container">
-        <div class="stats">
-            <div class="stat-item">
-                <div class="stat-value" id="statCorrect">0</div>
-                <div class="stat-label">Correctes</div>
+        <!-- Questions Tab -->
+        <div class="tab-content active" id="tab-questions">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-value" id="statCorrect">0</div>
+                    <div class="stat-label">Correctes</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="statWrong">0</div>
+                    <div class="stat-label">Incorrectes</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="statRemaining">500</div>
+                    <div class="stat-label">Restantes</div>
+                </div>
             </div>
-            <div class="stat-item">
-                <div class="stat-value" id="statWrong">0</div>
-                <div class="stat-label">Incorrectes</div>
+            
+            <div class="progress-section">
+                <div class="progress-title">Progression par épreuve</div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-label">
+                        <span>Culture générale</span>
+                        <span id="prog-culture">0/125</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill culture" id="bar-culture" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-label">
+                        <span>Français</span>
+                        <span id="prog-francais">0/125</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill francais" id="bar-francais" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-label">
+                        <span>Logique & Numérique</span>
+                        <span id="prog-logique">0/125</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill logique" id="bar-logique" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-label">
+                        <span>Anglais</span>
+                        <span id="prog-anglais">0/125</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill anglais" id="bar-anglais" style="width: 0%"></div>
+                    </div>
+                </div>
             </div>
-            <div class="stat-item">
-                <div class="stat-value" id="statRemaining">500</div>
-                <div class="stat-label">Restantes</div>
+            
+            <div class="action-buttons">
+                <button class="btn-action btn-shuffle" onclick="shuffleQuestions()">🔀 Mélanger</button>
+                <button class="btn-action btn-reset" onclick="resetProgress()">🗑️ Réinitialiser</button>
+            </div>
+            
+            <div class="filter-tabs" id="filterTabs">
+                <div class="filter-tab active" data-filter="all">Toutes</div>
+                <div class="filter-tab" data-filter="Culture générale, économique et managériale">Culture</div>
+                <div class="filter-tab" data-filter="Compréhension et expression écrite en français">Français</div>
+                <div class="filter-tab" data-filter="Raisonnement logique et numérique">Logique</div>
+                <div class="filter-tab" data-filter="Compréhension et expression écrite en anglais">Anglais</div>
+            </div>
+            
+            <div class="card" id="questionCard"></div>
+        </div>
+        
+        <!-- Leçons Tab -->
+        <div class="tab-content" id="tab-lecons">
+            <div class="lesson-card">
+                <div class="lesson-title">📰 Culture générale, économique et managériale</div>
+                <div class="lesson-content">
+                    <p>Cette épreuve couvre l'actualité, l'économie et le management.</p>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Thèmes clés</div>
+                        <ul>
+                            <li><strong>Actualité :</strong> politique, économie, international, sport, culture</li>
+                            <li><strong>Économie :</strong> PIB, inflation, chômage, politique monétaire et budgétaire</li>
+                            <li><strong>Management :</strong>Taylor, Fayol, Weber, Maslow, Herzberg, McGregor</li>
+                        </ul>
+                    </div>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Notions importantes</div>
+                        <ul>
+                            <li><strong>PIB :</strong> richesse produite sur un territoire</li>
+                            <li><strong>Inflation :</strong> hausse générale et durable des prix</li>
+                            <li><strong>Chômage structurel :</strong> inadéquation durable offre/demande d'emploi</li>
+                            <li><strong>Taux de marge :</strong> EBE / valeur ajoutée</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lesson-card">
+                <div class="lesson-title">📝 Compréhension et expression écrite en français</div>
+                <div class="lesson-content">
+                    <p>35 questions d'expression + 15 de compréhension de texte.</p>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Orthographe et grammaire</div>
+                        <ul>
+                            <li><strong>Homophones :</strong> où/où, ou/où, a/à, et/est</li>
+                            <li><strong>Accords :</strong> sujet-verbe, nom-adjectif, participe passé</li>
+                            <li><strong>Conjugaison :</strong> indicatif, subjonctif, conditionnel</li>
+                        </ul>
+                    </div>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Vocabulaire</div>
+                        <ul>
+                            <li>Paronymes : confusion de mots proches</li>
+                            <li>Reformulation : trouver la phrase équivalente</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lesson-card">
+                <div class="lesson-title">🔢 Raisonnement logique et numérique</div>
+                <div class="lesson-content">
+                    <p>20 questions de calcul et logique.</p>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Calculs essentiels</div>
+                        <ul>
+                            <li><strong>Pourcentages :</strong> coefficient multiplicateur, remise successive</li>
+                            <li><strong>Calcul commercial :</strong> marge, TVA, benefit</li>
+                            <li><strong>Proportionnalité :</strong> règle de trois</li>
+                            <li><strong>Fractions :</strong> addition, multiplication, comparaison</li>
+                            <li><strong>Puissances et racines :</strong> règles de calcul</li>
+                            <li><strong>Statistiques :</strong> moyenne, moyenne pondérée</li>
+                        </ul>
+                    </div>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Méthodologie</div>
+                        <ul>
+                            <li>Environ 2 minutes par question</li>
+                            <li>Vérifiez vos calculs</li>
+                            <li>Éliminez les réponses impossibles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lesson-card">
+                <div class="lesson-title">🇬🇧 Compréhension et expression écrite en anglais</div>
+                <div class="lesson-content">
+                    <p>35 questions d'expression + 15 de compréhension de texte.</p>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Grammaire</div>
+                        <ul>
+                            <li><strong>Tenses :</strong> present simple, present perfect, past simple</li>
+                            <li><strong>Conditionnels :</strong> type 1, 2, 3</li>
+                            <li><strong>Modals :</strong> can, could, must, should, might</li>
+                            <li><strong>Gerund & Infinitive :</strong> after verbs like suggest, deny</li>
+                            <li><strong>Relative clauses :</strong> who, which, that, whose</li>
+                            <li><strong>Passive voice :</strong> be + past participle</li>
+                            <li><strong>Inversion :</strong> after hardly, not only</li>
+                        </ul>
+                    </div>
+                    <div class="lesson-section">
+                        <div class="lesson-section-title">Vocabulaire des affaires</div>
+                        <ul>
+                            <li>Turnover = chiffre d'affaires</li>
+                            <li>Stakeholder = partie prenante</li>
+                            <li>Break even = point mort</li>
+                            <li>Liability = passif / dette</li>
+                            <li>Cash flow = flux de trésorerie</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
         
-        <div class="filter-tabs" id="filterTabs">
-            <div class="filter-tab active" data-filter="all">Toutes</div>
-            <div class="filter-tab" data-filter="Culture générale, économique et managériale">Culture générale</div>
-            <div class="filter-tab" data-filter="Compréhension et expression écrite en français">Français</div>
-            <div class="filter-tab" data-filter="Raisonnement logique et numérique">Logique</div>
-            <div class="filter-tab" data-filter="Compréhension et expression écrite en anglais">Anglais</div>
-        </div>
-        
-        <div class="progress-bar">
-            <div class="progress-fill" id="progressFill" style="width: 0%"></div>
-        </div>
-        
-        <div class="card" id="questionCard">
-            <!-- Question will be inserted here -->
+        <!-- Stats Tab -->
+        <div class="tab-content" id="tab-stats">
+            <div class="card">
+                <div class="question-meta">
+                    <span class="question-number">Statistiques globales</span>
+                </div>
+                <div id="globalStats"></div>
+            </div>
         </div>
     </div>
     
-    <div class="bottom-nav">
+    <div class="bottom-nav" id="bottomNav">
         <button class="btn btn-secondary" id="prevBtn" onclick="previousQuestion()">← Précédent</button>
         <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">Suivant →</button>
     </div>
@@ -351,12 +580,43 @@
         
         let currentIndex = 0;
         let filteredQuestions = [...QUESTIONS];
-        let userAnswers = {}; // { questionId: selectedLetter }
+        let userAnswers = {};
         let currentFilter = 'all';
+        let currentTab = 'questions';
+        
+        // Load saved progress
+        function loadProgress() {
+            const saved = localStorage.getItem('iae_progress');
+            if (saved) {
+                userAnswers = JSON.parse(saved);
+            }
+        }
+        
+        // Save progress
+        function saveProgress() {
+            localStorage.setItem('iae_progress', JSON.stringify(userAnswers));
+        }
+        
+        function switchTab(tabName) {
+            currentTab = tabName;
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
+            
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.getElementById(`tab-${tabName}`).classList.add('active');
+            
+            document.getElementById('bottomNav').style.display = tabName === 'questions' ? 'flex' : 'none';
+            
+            if (tabName === 'stats') {
+                updateGlobalStats();
+            }
+        }
         
         function init() {
+            loadProgress();
             loadQuestion();
             updateStats();
+            updateProgressBars();
         }
         
         function loadQuestion() {
@@ -376,8 +636,6 @@
                     } else if (r.letter === userAnswer) {
                         cls += ' wrong';
                     }
-                } else if (r.letter === userAnswer) {
-                    cls += ' selected';
                 }
                 
                 return `
@@ -408,20 +666,19 @@
                 ${feedbackHtml}
             `;
             
-            document.getElementById('headerScore').textContent = `Question ${currentIndex + 1} / ${filteredQuestions.length}`;
-            document.getElementById('progressFill').style.width = `${((currentIndex + 1) / filteredQuestions.length) * 100}%`;
-            
             document.getElementById('prevBtn').disabled = currentIndex === 0;
             document.getElementById('nextBtn').disabled = currentIndex === filteredQuestions.length - 1;
         }
         
         function selectAnswer(letter) {
             const q = filteredQuestions[currentIndex];
-            if (userAnswers[q.id] !== undefined) return; // Already answered
+            if (userAnswers[q.id] !== undefined) return;
             
             userAnswers[q.id] = letter;
+            saveProgress();
             loadQuestion();
             updateStats();
+            updateProgressBars();
         }
         
         function nextQuestion() {
@@ -437,6 +694,27 @@
                 currentIndex--;
                 loadQuestion();
                 window.scrollTo(0, 0);
+            }
+        }
+        
+        function shuffleQuestions() {
+            for (let i = filteredQuestions.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [filteredQuestions[i], filteredQuestions[j]] = [filteredQuestions[j], filteredQuestions[i]];
+            }
+            currentIndex = 0;
+            loadQuestion();
+            window.scrollTo(0, 0);
+        }
+        
+        function resetProgress() {
+            if (confirm('Êtes-vous sûr de vouloir réinitialiser toute votre progression ?')) {
+                userAnswers = {};
+                localStorage.removeItem('iae_progress');
+                currentIndex = 0;
+                loadQuestion();
+                updateStats();
+                updateProgressBars();
             }
         }
         
@@ -456,7 +734,65 @@
             
             document.getElementById('statCorrect').textContent = correct;
             document.getElementById('statWrong').textContent = wrong;
-            document.getElementById('statRemaining').textContent = filteredQuestions.length - answered;
+            document.getElementById('statRemaining').textContent = QUESTIONS.length - answered;
+        }
+        
+        function updateProgressBars() {
+            const categories = {
+                'culture': 'Culture générale, économique et managériale',
+                'francais': 'Compréhension et expression écrite en français',
+                'logique': 'Raisonnement logique et numérique',
+                'anglais': 'Compréhension et expression écrite en anglais'
+            };
+            
+            for (const [key, epreuve] of Object.entries(categories)) {
+                const total = QUESTIONS.filter(q => q.epreuve === epreuve).length;
+                const answered = Object.keys(userAnswers).filter(qid => {
+                    const q = QUESTIONS.find(q => q.id == qid);
+                    return q && q.epreuve === epreuve;
+                }).length;
+                const percent = total > 0 ? (answered / total) * 100 : 0;
+                
+                document.getElementById(`prog-${key}`).textContent = `${answered}/${total}`;
+                document.getElementById(`bar-${key}`).style.width = `${percent}%`;
+            }
+        }
+        
+        function updateGlobalStats() {
+            const answered = Object.keys(userAnswers).length;
+            let correct = 0;
+            let wrong = 0;
+            
+            for (const [qid, answer] of Object.entries(userAnswers)) {
+                const q = QUESTIONS.find(q => q.id == qid);
+                if (q && q.bonne_reponse === answer) {
+                    correct++;
+                } else {
+                    wrong++;
+                }
+            }
+            
+            const percent = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+            
+            document.getElementById('globalStats').innerHTML = `
+                <div style="text-align: center; padding: 20px;">
+                    <div style="font-size: 3rem; font-weight: 700; color: #667eea;">${percent}%</div>
+                    <div style="color: #999; margin-top: 5px;">Taux de réussite</div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px;">
+                    <div style="text-align: center; padding: 15px; background: #e8f5e9; border-radius: 8px;">
+                        <div style="font-size: 1.5rem; font-weight: 700; color: #2e7d32;">${correct}</div>
+                        <div style="font-size: 0.8rem; color: #666;">Correctes</div>
+                    </div>
+                    <div style="text-align: center; padding: 15px; background: #ffebee; border-radius: 8px;">
+                        <div style="font-size: 1.5rem; font-weight: 700; color: #c62828;">${wrong}</div>
+                        <div style="font-size: 0.8rem; color: #666;">Incorrectes</div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 15px; color: #999; font-size: 0.9rem;">
+                    ${answered} / ${QUESTIONS.length} questions répondues
+                </div>
+            `;
         }
         
         // Filter tabs
@@ -474,7 +810,6 @@
                 
                 currentIndex = 0;
                 loadQuestion();
-                updateStats();
             });
         });
         
