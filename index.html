@@ -469,6 +469,7 @@
 <body>
     <div class="header">
         <h1>📚 Score IAE-MESSAGE</h1>
+        <div style="font-size: 0.85rem; opacity: 0.9; margin-top: 4px;" id="totalQuestionsHeader"></div>
     </div>
     
     <div class="tabs">
@@ -490,7 +491,7 @@
                     <div class="stat-label">Incorrectes</div>
                 </div>
                 <div class="stat-box">
-                    <div class="stat-value" id="statRemaining">985</div>
+                    <div class="stat-value" id="statRemaining">0</div>
                     <div class="stat-label">Restantes</div>
                 </div>
             </div>
@@ -1089,6 +1090,7 @@
             loadQuestion();
             updateStats();
             updateProgressBars();
+            document.getElementById('totalQuestionsHeader').textContent = `${QUESTIONS.length} questions au total`;
         }
         
         function loadQuestion() {
