@@ -368,7 +368,92 @@
             color: #764ba2;
             margin-bottom: 6px;
         }
-    </style>
+    
+        .lesson-category-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #333;
+            margin: 20px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        .lesson-header {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .lesson-num {
+            background: #667eea;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+        
+        .lesson-categorie {
+            background: #f0f0f0;
+            color: #666;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        .lesson-duree {
+            color: #999;
+            font-size: 0.75rem;
+        }
+        
+        .lesson-subtitle {
+            color: #666;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+        
+        .lesson-reflexe {
+            background: #e3f2fd;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        .lesson-details {
+            margin-top: 8px;
+        }
+        
+        .lesson-details summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: #667eea;
+            padding: 8px;
+            background: #f5f5f5;
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+        
+        .lesson-details summary:hover {
+            background: #e0e0e0;
+        }
+        
+        .lesson-details[open] summary {
+            margin-bottom: 8px;
+        }
+        
+        .lesson-details .lesson-content {
+            padding: 10px;
+            background: #fafafa;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+</style>
 </head>
 <body>
     <div class="header">
@@ -455,108 +540,484 @@
             <div class="card" id="questionCard"></div>
         </div>
         
-        <!-- Leçons Tab -->
+                <!-- Leçons Tab -->
         <div class="tab-content" id="tab-lecons">
-            <div class="lesson-card">
-                <div class="lesson-title">📰 Culture générale, économique et managériale</div>
-                <div class="lesson-content">
-                    <p>Cette épreuve couvre l'actualité, l'économie et le management.</p>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Thèmes clés</div>
-                        <ul>
-                            <li><strong>Actualité :</strong> politique, économie, international, sport, culture</li>
-                            <li><strong>Économie :</strong> PIB, inflation, chômage, politique monétaire et budgétaire</li>
-                            <li><strong>Management :</strong>Taylor, Fayol, Weber, Maslow, Herzberg, McGregor</li>
-                        </ul>
-                    </div>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Notions importantes</div>
-                        <ul>
-                            <li><strong>PIB :</strong> richesse produite sur un territoire</li>
-                            <li><strong>Inflation :</strong> hausse générale et durable des prix</li>
-                            <li><strong>Chômage structurel :</strong> inadéquation durable offre/demande d'emploi</li>
-                            <li><strong>Taux de marge :</strong> EBE / valeur ajoutée</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="lesson-card">
-                <div class="lesson-title">📝 Compréhension et expression écrite en français</div>
-                <div class="lesson-content">
-                    <p>35 questions d'expression + 15 de compréhension de texte.</p>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Orthographe et grammaire</div>
-                        <ul>
-                            <li><strong>Homophones :</strong> où/où, ou/où, a/à, et/est</li>
-                            <li><strong>Accords :</strong> sujet-verbe, nom-adjectif, participe passé</li>
-                            <li><strong>Conjugaison :</strong> indicatif, subjonctif, conditionnel</li>
-                        </ul>
-                    </div>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Vocabulaire</div>
-                        <ul>
-                            <li>Paronymes : confusion de mots proches</li>
-                            <li>Reformulation : trouver la phrase équivalente</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="lesson-card">
-                <div class="lesson-title">🔢 Raisonnement logique et numérique</div>
-                <div class="lesson-content">
-                    <p>20 questions de calcul et logique.</p>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Calculs essentiels</div>
-                        <ul>
-                            <li><strong>Pourcentages :</strong> coefficient multiplicateur, remise successive</li>
-                            <li><strong>Calcul commercial :</strong> marge, TVA, benefit</li>
-                            <li><strong>Proportionnalité :</strong> règle de trois</li>
-                            <li><strong>Fractions :</strong> addition, multiplication, comparaison</li>
-                            <li><strong>Puissances et racines :</strong> règles de calcul</li>
-                            <li><strong>Statistiques :</strong> moyenne, moyenne pondérée</li>
-                        </ul>
-                    </div>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Méthodologie</div>
-                        <ul>
-                            <li>Environ 2 minutes par question</li>
-                            <li>Vérifiez vos calculs</li>
-                            <li>Éliminez les réponses impossibles</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="lesson-card">
-                <div class="lesson-title">🇬🇧 Compréhension et expression écrite en anglais</div>
-                <div class="lesson-content">
-                    <p>35 questions d'expression + 15 de compréhension de texte.</p>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Grammaire</div>
-                        <ul>
-                            <li><strong>Tenses :</strong> present simple, present perfect, past simple</li>
-                            <li><strong>Conditionnels :</strong> type 1, 2, 3</li>
-                            <li><strong>Modals :</strong> can, could, must, should, might</li>
-                            <li><strong>Gerund & Infinitive :</strong> after verbs like suggest, deny</li>
-                            <li><strong>Relative clauses :</strong> who, which, that, whose</li>
-                            <li><strong>Passive voice :</strong> be + past participle</li>
-                            <li><strong>Inversion :</strong> after hardly, not only</li>
-                        </ul>
-                    </div>
-                    <div class="lesson-section">
-                        <div class="lesson-section-title">Vocabulaire des affaires</div>
-                        <ul>
-                            <li>Turnover = chiffre d'affaires</li>
-                            <li>Stakeholder = partie prenante</li>
-                            <li>Break even = point mort</li>
-                            <li>Liability = passif / dette</li>
-                            <li>Cash flow = flux de trésorerie</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+            <div class="lesson-category-title">📝 Français</div>
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">01</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Trouver le vrai sujet</div>
+        <div class="lesson-subtitle">L'accord sujet-verbe sans se faire piéger</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Avant de choisir la terminaison, demande-toi « qui est-ce qui ? » et ignore tout ce qui se trouve entre le verbe et son sujet.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Le verbe s'accorde avec son sujet, pas avec le mot le plus proche. Dans « La liste des candidats a été publiée », le sujet est « la liste », pas « les candidats » : on écrit donc « a été ».<br>2. Quand le sujet est inversé, il passe après le verbe. Dans « Dans ce rapport figurent plusieurs erreurs », le sujet est « plusieurs erreurs » : le verbe se met au pluriel.<br>3. Avec « qui », le verbe de la relative s'accorde avec l'antécédent. « C'est toi qui as le dossier » : « qui » reprend « toi », donc « as ».<br>4. Les expressions de quantité ont leurs habitudes : « la plupart des », « beaucoup de », « un grand nombre de » entraînent le pluriel ; « chacun » et « aucun » restent au singulier.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Les résultats de l'enquête montrent une baisse. — Sujet = les résultats. Le complément « de l'enquête » ne compte pas.<br>Incorrect : La liste des candidats ont été publiée. — Sujet = la liste, singulier : « a été publiée ».<br>Correct : C'est moi qui ai raison. — « qui » reprend « moi » : première personne.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• Le mot juste avant le verbe n'est presque jamais le sujet : c'est le piège numéro un du concours.<br>• « L'un des candidats qui a réussi » : ici « qui » reprend « l'un », donc singulier. Ne va pas chercher « candidats ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">02</span>
+            <span class="lesson-categorie">Orthographe</span>
+            <span class="lesson-duree">⏱ 7 min</span>
+        </div>
+        <div class="lesson-title">Le participe passé</div>
+        <div class="lesson-subtitle">Avec être, avec avoir, et le cas qui rapporte des points</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Avec être, le participe s'accorde avec le sujet. Avec avoir, il ne bouge pas — sauf si le complément d'objet direct est placé avant le verbe.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Avec l'auxiliaire être, le participe passé se comporte comme un adjectif : « Elle est partie », « Ils sont arrivés ».<br>2. Avec l'auxiliaire avoir, aucun accord avec le sujet : « Elles ont mangé ». C'est le piège classique, on est tenté d'accorder avec « elles ».<br>3. L'exception qui tombe au concours : si le complément d'objet direct est placé avant le verbe, le participe s'accorde avec lui. « Les décisions qu'il a prises » : « qu' » = les décisions, féminin pluriel, donc « prises ».<br>4. Pour trouver le complément d'objet direct, pose la question « il a pris quoi ? ». Si la réponse est avant le verbe, tu accordes ; si elle est après, tu n'accordes pas.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Les fleurs que j'ai cueillies sont fanées. — « que » = les fleurs, avant le verbe : accord au féminin pluriel.<br>Correct : Elles ont mangé au restaurant. — Avec « avoir », pas d'accord avec le sujet.<br>Incorrect : Les fleurs que j'ai cueilli. — Il manque l'accord : « cueillies ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• Les verbes pronominaux suivent la même logique : « Elle s'est lavée » (elle a lavé elle-même, objet avant) mais « Elle s'est lavé les mains » (l'objet « les mains » est après, donc pas d'accord).<br>• « Ils se sont succédé » : pas d'accord, car on succède à quelqu'un, il n'y a pas d'objet direct.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">03</span>
+            <span class="lesson-categorie">Orthographe</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Les homophones grammaticaux</div>
+        <div class="lesson-subtitle">a ou à, ou ou où, ce ou se, ces ou ses</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Remplace le mot par une forme qui sonne différemment : si tu peux dire « avait », c'est « a » ; si tu peux dire « ou bien », c'est « ou ».
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. « a » est le verbe avoir (« il a raison » → il avait raison). « à » est une préposition, souvent un lieu ou un destinataire, et ne se remplace pas par « avait ».<br>2. « ou » propose un choix et se remplace par « ou bien ». « où » indique un lieu ou pose une question de lieu.<br>3. « ce » accompagne un nom (« ce dossier ») ou le verbe être (« c'est »). « se » accompagne un verbe pronominal (« se rendre compte », « se laver »).<br>4. « ces » montre (« ces documents-là »), « ses » possède (« ses documents », les siens). Astuce : au singulier, « ce document » pour « ces », « son document » pour « ses ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Il ne sait pas où il doit aller. — Question de lieu : « où » avec accent.<br>Correct : Paul a invité ses amis. — Les amis de Paul : possession, « ses ».<br>Incorrect : Elle ce rend compte trop tard. — Verbe pronominal : « se rendre compte ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « C'est » et « s'est » se distinguent par le remplacement : « cela est » fonctionne pour « c'est ».<br>• « davantage » (plus) ne s'écrit jamais « d'avantage » (un avantage). Le concours aime cette paire.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">04</span>
+            <span class="lesson-categorie">Conjugaison</span>
+            <span class="lesson-duree">⏱ 5 min</span>
+        </div>
+        <div class="lesson-title">é, er, ez : la terminaison qui fait mal</div>
+        <div class="lesson-subtitle">La technique du verbe « vendre »</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Remplace le verbe par « vendre » : si tu peux dire « vendre », c'est -er ; si tu peux dire « vendu », c'est -é ; si tu peux dire « vous vendez », c'est -ez.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Après un autre verbe conjugué, un verbe à l'infinitif s'écrit en -er : « Il faut signer », « Je vais appeler », « Elle veut partir ». Test : « il faut vendre » fonctionne.<br>2. Après avoir ou être, c'est le participe passé en -é : « J'ai envoyé », « Elle est arrivée ». Test : « j'ai vendu » fonctionne.<br>3. À la deuxième personne du pluriel, le verbe se termine par -ez : « Vous envoyez », « Envoyez ce dossier ». Test : « vous vendez » fonctionne.<br>4. Attention au petit mot « de » : « Il a oublié de signer » donne l'infinitif, alors que « Il a signé » donne le participe.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Il faut signer le contrat. — On peut dire « il faut vendre » : infinitif en -er.<br>Correct : J'ai envoyé le dossier. — On peut dire « j'ai vendu » : participe en -é.<br>Incorrect : Vous devez envoyé le dossier. — Après « devez », c'est l'infinitif : « envoyer ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « J'ai affaire à » n'a rien à voir avec « j'ai à faire » : le premier signifie « je traite avec », le second « j'ai des choses à faire ».<br>• Ne confonds pas « -ai » (passé simple : « je pensai ») et « -ais » (imparfait : « je pensais »). L'imparfait décrit une habitude ou un décor : « Chaque matin, je pensais à ce dossier ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">05</span>
+            <span class="lesson-categorie">Conjugaison</span>
+            <span class="lesson-duree">⏱ 7 min</span>
+        </div>
+        <div class="lesson-title">Le subjonctif après « que »</div>
+        <div class="lesson-subtitle">Reconnaître les déclencheurs, retenir quatre formes</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Dès que tu vois « il faut que », « bien que », « pour que », « avant que », le verbe qui suit passe au subjonctif, pas à l'indicatif.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Le subjonctif exprime le souhait, l'obligation, le doute, la concession. Il est presque toujours introduit par « que ».<br>2. Déclencheurs à connaître : il faut que, il est important que, je veux que, bien que, quoique, pour que, afin que, avant que, à condition que, douter que.<br>3. Formation : pour la plupart des verbes, on prend la forme de « ils » au présent, on enlève -ent, et on ajoute -e, -es, -e, -ions, -iez, -ent. « Ils finissent » donne « que je finisse ».<br>4. Quatre irréguliers à mémoriser : que je sois, que j'aie, que j'aille, que je fasse. Et deux formes utiles : que je puisse, que je sache.<br>5. À l'inverse, « penser que », « croire que », « espérer que » à la forme affirmative restent à l'indicatif : « Je pense qu'il a raison ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Il faut que tu finisses ce dossier. — « Il faut que » déclenche le subjonctif : finisses.<br>Correct : Bien qu'il soit fatigué, il continue. — « Bien que » déclenche le subjonctif : soit.<br>Incorrect : Je pense qu'il ait raison. — À l'affirmatif, « penser que » demande l'indicatif : « il a raison ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Après que » se construit avec l'indicatif, pas le subjonctif : « Après qu'il est parti ». C'est l'inverse de « avant que ».<br>• « Quoique » (bien que) s'écrit en un mot ; « quoi que » (quelle que soit la chose) s'écrit en deux mots.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">06</span>
+            <span class="lesson-categorie">Orthographe</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Pluriels et accords pièges</div>
+        <div class="lesson-subtitle">Noms en -al, en -ou, couleurs et nombres</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Le pluriel ne s'entend pas : apprends les petites listes par cœur, elles rapportent plus de points que les grandes règles.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Les noms en -al font -aux au pluriel : un journal, des journaux ; un cheval, des chevaux. Exceptions à retenir : bal, carnaval, festival, récital et régal prennent un -s.<br>2. Les noms en -ou font -ous, sauf sept mots qui font -oux : bijou, caillou, chou, genou, hibou, joujou, pou.<br>3. Les adjectifs de couleur simples s'accordent : des robes roses, des yeux bleus. Mais si la couleur est un nom employé comme adjectif (marron, orange, cerise, ivoire), elle reste invariable : des chaussures marron.<br>4. Une couleur composée reste invariable : des chemises bleu clair, des yeux vert foncé.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Les journaux de dimanche sont épais. — Journal fait journaux au pluriel.<br>Incorrect : Elle porte des chaussures marrons. — « Marron » est un nom employé comme couleur : invariable.<br>Correct : Des chemises bleu clair. — Couleur composée : aucun accord.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Des chefs-d'œuvre » : dans un nom composé, seul le nom principal s'accorde ici. Ne mets pas de -s à « œuvre ».<br>• « Quatre-vingts » prend un -s, mais « quatre-vingt-un » n'en prend pas, car il est suivi d'un autre nombre.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">07</span>
+            <span class="lesson-categorie">Vocabulaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Paronymes : les mots jumeaux</div>
+        <div class="lesson-subtitle">Se tromper d'un seul son coûte un point</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Deux mots qui se ressemblent ne veulent pas dire la même chose : mémorise toujours la paire dans une phrase, jamais le mot seul.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Compréhensif signifie indulgent, qui comprend les autres. Compréhensible signifie qu'on peut comprendre : « un texte compréhensible ».<br>2. Éminent signifie remarquable, important. Imminent signifie qui va arriver très bientôt : « un danger imminent ».<br>3. Effraction est le fait de forcer une serrure. Infraction est la violation d'une règle ou d'une loi.<br>4. Allocation est une somme d'argent versée. Allocution est un discours court, une prise de parole.<br>5. Conjecture est une hypothèse. Conjoncture est la situation générale, souvent économique : « la conjoncture actuelle ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Le directeur a prononcé une allocution devant les équipes. — Un discours : allocution.<br>Correct : La conjoncture économique est difficile. — La situation générale : conjoncture.<br>Incorrect : Il a été condamné pour effraction de la loi. — Violation de la loi : infraction.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Adapter » signifie ajuster, « adopter » signifie choisir et faire sien. On adopte une décision, on adapte un produit.<br>• « Voir » signifie regarder, « voire » signifie et même : « Il est compétent, voire indispensable ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">08</span>
+            <span class="lesson-categorie">Expression</span>
+            <span class="lesson-duree">⏱ 8 min</span>
+        </div>
+        <div class="lesson-title">Connecteurs et reformulation</div>
+        <div class="lesson-subtitle">Lire la logique d'une phrase, pas les mots</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Un connecteur est un panneau de signalisation : « mais » tourne, « donc » conclut, « car » explique, « certes » annonce un bémol.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Opposition : mais, or, en revanche, toutefois, néanmoins, cependant. Le deuxième membre contredit le premier.<br>2. Cause : car, parce que, puisque, en effet. Conséquence : donc, par conséquent, ainsi, si bien que. Ne confonds pas les deux, c'est le piège favori des questions de reformulation.<br>3. Concession : bien que, quoique, certes... mais. On reconnaît une information vraie que l'on met de côté.<br>4. Addition : de plus, en outre, par ailleurs. Illustration : par exemple, ainsi, notamment. But : pour que, afin que, afin de.<br>5. Pour reformuler, ne cherche pas la phrase la plus élégante : cherche celle qui garde exactement le même sens, y compris la négation et les quantificateurs (« tous », « certains », « toujours »).</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Le produit est innovant ; toutefois, son prix reste élevé. — Toutefois marque une opposition : le prix tempère l'innovation.<br>Correct : La récolte a été mauvaise parce qu'il a plu tout l'été. — La pluie est la cause, la mauvaise récolte la conséquence.<br>Incorrect : Bien qu'il soit compétent, il a été promu. — Grammaticalement correct, mais incohérent : la concession annonce un contraste que « promu » annule.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « En effet » confirme et explique ; « en revanche » oppose. Les deux se ressemblent visuellement, pas logiquement.<br>• Une reformulation peut changer la voix passive en active sans changer le sens : « La décision a été prise par le comité » devient « Le comité a pris la décision ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">09</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 5 min</span>
+        </div>
+        <div class="lesson-title">Les phrases fautives classiques</div>
+        <div class="lesson-subtitle">Malgré que, après que, voire : les fautes qui reviennent</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> On ne te demande pas la plus belle phrase, mais la seule qui ne casse aucune règle : élimine les constructions suspectes avant de choisir.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. « Malgré que » est fautif. On dit « bien que » suivi du subjonctif, ou « malgré » suivi d'un nom : « Malgré son âge » et non « malgré qu'il soit âgé ».<br>2. « Après que » se construit avec l'indicatif : « Après qu'il est parti ». « Avant que » demande le subjonctif : « avant qu'il parte ».<br>3. « Voire » signifie et même : « Il est compétent, voire indispensable ». « Voir » est le verbe regarder.<br>4. « En vue de » est suivi d'un nom : « en vue d'une promotion ». « Afin de » est suivi d'un infinitif : « afin d'obtenir une promotion ».<br>5. « Compte tenu de » et « en raison de » sont suivis d'un nom, jamais de « que ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Bien qu'il pleuve, nous sortirons. — « Bien que » + subjonctif : construction correcte.<br>Incorrect : Malgré qu'il pleuve, nous sortirons. — « Malgré que » est fautif : préfère « bien que ».<br>Correct : Il est compétent, voire indispensable. — « Voire » signifie et même.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Au niveau de » est souvent employé à la place de « en ce qui concerne » ou « pour ». Dans un QCM, la phrase qui l'évite est souvent la bonne.<br>• « De manière à » exprime le but ; « de façon à » aussi. Mais « de manière que » demande le subjonctif.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">10</span>
+            <span class="lesson-categorie">Compréhension</span>
+            <span class="lesson-duree">⏱ 9 min</span>
+        </div>
+        <div class="lesson-title">Comprendre un texte économique</div>
+        <div class="lesson-subtitle">Méthode de lecture et pièges des 15 questions</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> La bonne réponse est presque toujours une reformulation, jamais une copie du texte : si une option reprend les mots exacts de l'auteur, méfie-toi.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Étape 1, deux minutes : lis le texte en entier sans t'arrêter, pour repérer le sujet, le ton et le plan. Ne cherche pas encore les détails.<br>2. Étape 2 : lis les questions et repère les mots-clés (un chiffre, un nom, un connecteur). Chaque question renvoie à un passage précis.<br>3. Étape 3 : reviens au passage, lis la phrase entière et celle qui précède. La réponse dépend souvent du contexte immédiat, pas du mot isolé.<br>4. Les questions d'idée principale portent sur l'ensemble : élimine les options qui ne parlent que d'un détail ou qui exagèrent (« toujours », « jamais », « tous »).<br>5. Les questions d'inférence demandent ce que l'auteur laisse entendre. Reste collé au texte : une réponse vraie dans la vie réelle mais absente du texte est fausse.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Incorrect : Une option reprend trois mots du texte mais contredit la phrase. — C'est le piège du copié-collé : les mots sont familiers, le sens est faux.<br>Correct : Une option dit la même chose avec des synonymes. — C'est le signe d'une bonne réponse : reformulation fidèle.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Selon le texte » signifie : uniquement ce que dit l'auteur, pas ce que tu sais par ailleurs.<br>• Une phrase commençant par « Cependant » ou « Pourtant » renverse souvent l'idée précédente : les questions portent volontiers sur ce retournement.</div>
+        </details>
+    </div>
+    <div class="lesson-category-title">🇬🇧 Anglais</div>
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">01</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Present perfect ou past simple ?</div>
+        <div class="lesson-subtitle">Le temps qui relie au présent</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Une date terminée ou un moment passé précis appelle le past simple ; un lien avec maintenant appelle le present perfect.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Past simple : l'action est terminée et située dans le passé. On la raconte avec yesterday, last week, in 2020, two days ago. « She sent the report yesterday. »<br>2. Present perfect : have ou has + participe passé. L'action a un effet encore visible, ou la période n'est pas terminée. « She has just sent the report. »<br>3. Les marqueurs qui appellent le present perfect : since, for, just, yet, already, ever, never, so far, recently.<br>4. Since introduit un point de départ (« since 2019 »), for introduit une durée (« for five years »).<br>5. Attention : « ago » va toujours avec le past simple, jamais avec le present perfect.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : We have worked together since 2019. — Le lien continue aujourd'hui : present perfect.<br>Correct : We worked together in 2019. — Période terminée et datée : past simple.<br>Incorrect : She has sent the report yesterday. — « Yesterday » impose le past simple : « she sent ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « I have seen him last week » est faux : last week est terminé, donc « I saw him last week ».<br>• Avec « this morning », tout dépend : si la matinée est finie, past simple ; si elle dure encore, present perfect.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">02</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Les modaux</div>
+        <div class="lesson-subtitle">Obligation, conseil, capacité, possibilité</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Un modal ne prend jamais de -s et ne veut jamais de « to » : il porte le sens tout seul, suivi d'un verbe à l'infinitif sans to.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Must exprime une obligation forte, souvent personnelle : « You must finish this today. » Mustn't exprime une interdiction : « You mustn't smoke here. »<br>2. Have to exprime une obligation venue de l'extérieur : « I have to wear a suit at work. » Don't have to signifie ne pas être obligé : « You don't have to come. »<br>3. Should exprime un conseil : « You should take a break. » Ought to a le même sens, plus formel.<br>4. Can exprime la capacité ou la permission ; could la capacité passée ou une demande polie. May et might expriment la possibilité, might étant plus incertain.<br>5. Ne dis jamais « can to », « must to » ou « shoulds » : le modal est invariable et nu.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : You mustn't smoke in this area. — Interdiction : mustn't.<br>Correct : You don't have to come if you're busy. — Ce n'est pas obligatoire, mais c'est permis : don't have to.<br>Incorrect : She can to speak three languages. — Un modal ne prend pas « to » : « she can speak ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• Mustn't (interdiction) et don't have to (absence d'obligation) sont opposés : le concours les échange souvent.<br>• « Could » ne sert pas seulement au passé : « Could you help me? » est une demande polie au présent.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">03</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 7 min</span>
+        </div>
+        <div class="lesson-title">Les conditionnels</div>
+        <div class="lesson-subtitle">If, would, had : trois étages à ne pas mélanger</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Condition réelle : présent + will. Irréelle au présent : passé + would. Irréelle au passé : had + would have.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Condition réelle (ce qui peut arriver) : if + présent, then will + infinitif. « If it rains, we will cancel the meeting. »<br>2. Vérité générale : if + présent, présent. « If you heat water to 100°C, it boils. »<br>3. Condition irréelle au présent (imagination) : if + past simple, then would + infinitif. « If I had more time, I would travel. »<br>4. Condition irréelle au passé (regret) : if + had + participe passé, then would have + participe passé. « If she had known, she would have come. »<br>5. Wish suit la même logique : « I wish I had more time » (regret présent), « I wish I had studied harder » (regret passé).</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : If I had more time, I would learn Portuguese. — Irréel du présent : passé + would.<br>Incorrect : If it will rain, we will cancel. — Jamais « will » dans la proposition en if : « if it rains ».<br>Correct : If she had known, she would have come. — Irréel du passé : had + would have.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• Le « will » ne se met jamais juste après « if » dans ce type de phrase, même si le français dit « si il pleuvra ».<br>• « Would » ne va jamais dans la partie en if : on dit « if I were you », pas « if I would be you ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">04</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 5 min</span>
+        </div>
+        <div class="lesson-title">Prépositions : in, on, at</div>
+        <div class="lesson-subtitle">Le temps et le lieu sans hésiter</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> In pour une période longue ou un espace fermé, on pour un jour ou une surface, at pour une heure ou un point précis.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. In : les mois, les années, les saisons, les périodes de la journée. « in March », « in 2024 », « in the morning ».<br>2. On : les jours et les dates. « on Monday », « on 3 May », « on my birthday ».<br>3. At : les heures et les moments précis. « at 9 am », « at noon », « at night », « at the weekend » en anglais britannique.<br>4. Pour la durée : since + point de départ, for + durée, during + période ou événement. « since 2018 », « for three years », « during the meeting ».<br>5. Avec un lieu : in = à l'intérieur (« in the office »), on = sur une surface (« on the table »), at = à un point (« at the door »).</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : The meeting is on Monday at 9 am. — Jour : on. Heure : at.<br>Correct : We have been partners since 2018. — Point de départ : since.<br>Incorrect : We have been partners for 2018. — 2018 est un point de départ : « since 2018 ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « In the weekend » est fautif : on dit « at the weekend » (britannique) ou « on the weekend » (américain).<br>• « During » est suivi d'un nom (« during the meeting »), jamais d'une durée chiffrée seule.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">05</span>
+            <span class="lesson-categorie">Vocabulaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Les faux amis</div>
+        <div class="lesson-subtitle">Ces mots anglais qui ressemblent au français</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Un faux ami se traduit par la phrase, pas par le mot : demande-toi ce que la phrase raconte avant de choisir la traduction qui te semble évidente.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Actual signifie réel, effectif — pas actuel. « The actual cost » est le coût réel. Pour « actuel », on dit current.<br>2. Eventually signifie finalement — pas éventuellement. Pour « éventuellement », on dit possibly ou if needed.<br>3. Attend signifie assister à — pas attendre. Pour « attendre », on dit wait for.<br>4. Sensible signifie raisonnable, sensé — pas sensible. Pour « sensible », on dit sensitive.<br>5. Library signifie bibliothèque — pas librairie. Pour « librairie », on dit bookshop. Agenda signifie ordre du jour — pas agenda personnel, qui se dit diary.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Her reaction was perfectly sensible. — Sensible = raisonnable.<br>Correct : I will attend the meeting tomorrow. — Attend = assister à.<br>Incorrect : I will attend for you at the station. — Attendre = wait for : « I will wait for you ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Formation » existe en anglais mais signifie souvent création ou formation d'une équipe ; pour la formation professionnelle, on dit training.<br>• « Consistent » signifie cohérent, constant — pas consistant au sens de « solide ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">06</span>
+            <span class="lesson-categorie">Vocabulaire</span>
+            <span class="lesson-duree">⏱ 7 min</span>
+        </div>
+        <div class="lesson-title">Le vocabulaire des affaires</div>
+        <div class="lesson-subtitle">Les mots qui rapportent des points</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> En anglais des affaires, un mot correspond à un chiffre ou à une décision : apprends des paires précises, pas des listes vagues.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Revenue : le chiffre d'affaires, l'argent encaissé. Profit : le bénéfice, ce qui reste après les coûts. Turnover : en britannique le chiffre d'affaires, ou le taux de rotation du personnel.<br>2. Stakeholder : toute partie prenante (salariés, clients, riverains). Shareholder : uniquement l'actionnaire.<br>3. Forecast : une prévision. Target : un objectif. Deadline : la date limite, l'échéance.<br>4. Cost-effective : rentable, qui vaut son coût. To outsource : externaliser. Supply chain : la chaîne d'approvisionnement.<br>5. Merger : une fusion. Acquisition : un rachat. To break even : atteindre l'équilibre, ne plus perdre d'argent.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : Revenue rose by 10% while costs stayed flat. — Revenue = chiffre d'affaires.<br>Correct : We must meet the deadline or lose the contract. — Deadline = date limite.<br>Incorrect : The shareholders include every employee and customer. — Les parties prenantes sont les stakeholders, pas les shareholders.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Benefit » peut désigner un avantage ou une prestation sociale, pas toujours un bénéfice comptable : pour le résultat, préfère profit.<br>• « Turnover » a deux sens selon le contexte : chiffre d'affaires ou rotation du personnel. La phrase départage.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">07</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Comparatifs et quantifieurs</div>
+        <div class="lesson-subtitle">Fewer ou less, better ou best</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> On compare deux choses avec -er ou more, trois ou plus avec the -est ou the most ; et on compte ce qui se compte avec fewer et many.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Adjectifs courts : -er et the -est. « cheaper », « the cheapest ». Adjectifs longs : more et the most. « more expensive », « the most expensive ».<br>2. Irréguliers : good, better, the best ; bad, worse, the worst ; far, further, the furthest.<br>3. Comparaison d'égalité : as + adjectif + as. « as fast as ». Infériorité : less + adjectif + than.<br>4. Dénombrables : many, few, fewer. « fewer customers », « fewer than ten people ». Indénombrables : much, little, less. « less time », « less money ».<br>5. « The more..., the more... » exprime une corrélation : « The more we practise, the better we get. »</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : We have fewer customers than last year. — Customers se compte : fewer.<br>Correct : We have less time than expected. — Time ne se compte pas : less.<br>Incorrect : We have less customers than last year. — Customers se compte : « fewer customers ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Lesser » existe mais signifie moindre en importance, pas moins de quantité.<br>• « More easy » est fautif : on dit « easier ».</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">08</span>
+            <span class="lesson-categorie">Grammaire</span>
+            <span class="lesson-duree">⏱ 6 min</span>
+        </div>
+        <div class="lesson-title">Gérondif ou infinitif ?</div>
+        <div class="lesson-subtitle">C'est le verbe d'avant qui décide</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Ce n'est pas le sens qui commande, c'est le verbe précédent : enjoy et suggest appellent -ing, decide et want appellent to.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Verbes suivis de -ing : enjoy, avoid, mind, suggest, consider, keep, look forward to, be used to. « I enjoy working here. »<br>2. Verbes suivis de to + infinitif : decide, want, hope, plan, need, offer, promise, manage. « We decided to accept. »<br>3. Après une préposition, le verbe prend toujours -ing : « interested in learning », « good at speaking ».<br>4. « Used to + infinitif » exprime une habitude passée : « I used to work in Lyon ». « Be used to + -ing » signifie être habitué à : « I am used to working late ».<br>5. « Look forward to » contient « to », mais c'est une préposition : « I look forward to hearing from you ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Correct : She suggested postponing the meeting. — Suggest + -ing.<br>Correct : We decided to accept the offer. — Decide + to + infinitif.<br>Incorrect : I look forward to hear from you. — « To » est ici une préposition : « to hearing ».</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « Stop to smoke » signifie s'arrêter pour fumer ; « stop smoking » signifie arrêter de fumer. Le sens change.<br>• « Remember to lock » = ne pas oublier de ; « remember locking » = se souvenir d'avoir fait.</div>
+        </details>
+    </div>
+    
+    <div class="lesson-card">
+        <div class="lesson-header">
+            <span class="lesson-num">09</span>
+            <span class="lesson-categorie">Compréhension</span>
+            <span class="lesson-duree">⏱ 9 min</span>
+        </div>
+        <div class="lesson-title">Comprendre un texte en anglais</div>
+        <div class="lesson-subtitle">Méthode et pièges des 15 questions</div>
+        <div class="lesson-reflexe">
+            <strong>💡 Le réflexe :</strong> Ne traduis pas mot à mot : repère le sujet, le ton et les connecteurs. La bonne réponse reformule le texte, elle ne le recopie pas.
+        </div>
+        <details class="lesson-details">
+            <summary>Comment ça marche</summary>
+            <div class="lesson-content">1. Étape 1 : lis le titre et le premier paragraphe. Ils donnent le sujet et la thèse de l'auteur.<br>2. Étape 2 : lis les questions et souligne les mots-clés (chiffres, noms, verbes de opinion comme argue, suggest, claim).<br>3. Étape 3 : pour chaque question, retrouve le paragraphe concerné et lis la phrase complète, ainsi que la précédente.<br>4. Les questions d'idée principale : élimine les options trop larges, trop étroites ou qui ajoutent une idée absente.<br>5. Les questions de vocabulaire en contexte : le mot peut avoir un sens courant et un sens technique. Fie-toi à la phrase, pas au dictionnaire.<br>6. Les connecteurs changent tout : however, although, whereas annoncent un contraste ; therefore, thus annoncent une conséquence.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>Exemples</summary>
+            <div class="lesson-content">Incorrect : An option repeats words from the text but reverses the meaning. — C'est le piège du copié-collé.<br>Correct : An option uses synonyms and keeps the same logic. — Bonne réponse probable.</div>
+        </details>
+        <details class="lesson-details">
+            <summary>⚠️ Pièges</summary>
+            <div class="lesson-content">• « According to the text » limite la réponse au texte : une opinion vraie mais non écrite est fausse.<br>• Les mots « always », « never », « all » dans une option sont souvent le signe d'une généralisation fausse.</div>
+        </details>
+    </div>
+    
         </div>
         
         <!-- Stats Tab -->
